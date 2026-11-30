@@ -1,0 +1,20 @@
+Double Shot Windows handheld receiver
+
+The receiver and required shared transport/input headers retain their original
+SPDX notices and are distributed under GPL-2.0-only. LICENSE.txt contains GPL v2.
+The corresponding source and build instructions accompany this release.
+
+SDL2 2.32.10 is dynamically linked. Copyright SDL contributors; zlib license.
+The unchanged accepted x64 runtime is accompanied by LICENSE-SDL2.txt.
+SDL2 development headers/tools are supplied separately for rebuilding.
+Official project: https://github.com/libsdl-org/SDL/tree/release-2.32.10
+
+The Wii U input wire layout was informed by public libdrc documentation:
+GaryOderNichts/libdrc fe2eb2a1f5976f155c4576e6d904e606414bba8a,
+Mema Hacking and contributors. This is a Windows emulator companion, not
+Nintendo firmware or a radio/authentication implementation.
+
+The icon is the project artwork provided by the project owner. Windows API,
+Media Foundation, HID, XInput and cryptography components are supplied by the OS,
+not redistributed by this package. No host video encoder or dongle firmware
+implementation is linked into this standalone receiver.

@@ -1,0 +1,4 @@
+build/
+build-receiver/
+*.obj
+*.res
