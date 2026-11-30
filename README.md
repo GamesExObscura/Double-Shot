@@ -1,5 +1,7 @@
 # Double Shot 1.0.0
 
+<p align="center"><img src="assets/DoubleShot.png" alt="Double Shot" width="160"></p>
+
 A Windows x64 handheld companion for CemuX, AzaharX and melonDSX.
 
 ## Connect
