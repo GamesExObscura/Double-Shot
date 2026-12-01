@@ -34,19 +34,6 @@ Skylanders retains its portal-active removal restriction. LEGO Dimensions is
 CemuX-only. Native HOME is not available on DS. Camera/motion/rumble support also
 depends on the device and game. No zero-latency or universal-game claim is made.
 
-## Privacy and Data
-
-The release contains no personal settings, saved pairing records, live connection credentials,
-logs, saves, games, figure dumps, console keys or system files. Synthetic
-diagnostic fixtures use only loopback addresses and public dummy test codes;
-they are not saved user credentials or connection defaults.
-Pairing is saved locally using Windows data protection when the user connects.
-The legacy local settings-folder name is retained for compatibility with earlier
-receivers. Installing this package does not erase or replace an existing profile.
-
-This is the Windows handheld receiver only. No physical GamePad dongle worker,
-radio firmware or experimental hardware implementation is included.
-
 ## Build
 
 Requires Windows x64, PowerShell 7.2+, Visual Studio 2022 C++/Windows SDK tools,
